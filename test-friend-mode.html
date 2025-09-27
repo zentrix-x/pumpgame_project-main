@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friend Mode Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #1a1a1a;
+            color: white;
+        }
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .test-link {
+            display: block;
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            border: 2px solid #555;
+        }
+        .test-link:hover {
+            background-color: #555;
+            border-color: #777;
+        }
+        .instructions {
+            background-color: #2a2a2a;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .friend1 { border-color: #FECA57 !important; }
+        .friend2 { border-color: #7ED321 !important; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🎮 Friend Mode Test</h1>
+        
+        <div class="instructions">
+            <h2>Testing Instructions:</h2>
+            <ol>
+                <li>Click "Friend 1" to open the first friend in a new tab</li>
+                <li>Click "Friend 2" to open the second friend in a new tab</li>
+                <li>Both friends should see each other's snakes with different colors</li>
+                <li>Both friends should see 6 bot snakes</li>
+                <li>Check the browser console for debug messages</li>
+            </ol>
+        </div>
+
+        <h2>Test Links:</h2>
+        
+        <a href="http://localhost:3000/snake/us/room123?mode=friends" 
+           class="test-link friend1" 
+           target="_blank">
+            👤 Friend 1 (Yellow Snake) - Open in New Tab
+        </a>
+        
+        <a href="http://localhost:3000/snake/us/room123?mode=friends" 
+           class="test-link friend2" 
+           target="_blank">
+            👤 Friend 2 (Green Snake) - Open in New Tab
+        </a>
+
+        <h2>Expected Results:</h2>
+        <ul>
+            <li>✅ Both friends should see each other's snakes</li>
+            <li>✅ Friend 1 should have a yellow snake</li>
+            <li>✅ Friend 2 should have a green snake</li>
+            <li>✅ Both should see 6 bot snakes with different colors</li>
+            <li>✅ Minimap should show all players and bots</li>
+        </ul>
+
+        <h2>Debug Console Messages to Look For:</h2>
+        <ul>
+            <li><code>🎮 Friend mode enabled - Friend Battle</code></li>
+            <li><code>🎨 Player color set to: #FECA57 (friend mode: true)</code></li>
+            <li><code>🎨 Player color set to: #7ED321 (friend mode: true)</code></li>
+            <li><code>🤖 Drawing X server bots</code></li>
+            <li><code>🎮 Friend mode: Rendering X other players</code></li>
+        </ul>
+    </div>
+</body>
+</html>
